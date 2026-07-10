@@ -145,11 +145,11 @@ class MobilePortada extends StatelessWidget {
             children: [
               SizedBox(height: 80),
               Text(
-                "Texto Principal de la Web",
+                "Diseño de Software &\nExperiencias Digitales",
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 34,
-                  fontWeight: FontWeight.bold,
+                  fontWeight: FontWeight.w900,
                   color: Colors.white,
                   letterSpacing: -0.5,
                   height: 1.2,
@@ -157,10 +157,10 @@ class MobilePortada extends StatelessWidget {
               ),
               SizedBox(height: 20),
               Text(
-                "Sumate a nuestro servicio de desarrollo web e impulsa tu negocio o emprendimiento a otro nivel.",
+                "Especializado en construir ecosistemas web modernos, optimizados y de alto impacto. Transformo código complejo en interfaces fluidas que impulsan negocios al siguiente nivel.",
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  fontSize: 16,
+                  fontSize: 15,
                   color: Color(0xFF94A3B8),
                   height: 1.5,
                 ),
